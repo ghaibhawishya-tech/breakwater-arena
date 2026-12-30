@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102733"><title>BREAKWATER — Mech Fighting</title>
+<link rel="icon" href="data:,">
+  <script type="module" crossorigin src="./assets/index-BzroCLM1.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DWG1xpt1.css">
+</head>
+<body class="loading">
+<canvas id="game" aria-label="Breakwater three-dimensional fighting arena"></canvas>
+<div id="shade"></div>
+<header>
+<div class="brand"><svg viewBox="0 0 58 36"><path d="M0 27 18 3h12L12 27zm18 0L36 3h19L43 19h-9l6-8h-1L27 27zm-5 6 6-4h24l6-8h9L48 33z"/></svg> PACIFIC MECH LEAGUE</div>
+<nav>
+<button id="help" title="Controls (H)" aria-label="Controls"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M5 9h2m2 0h2m2 0h2m2 0h2M5 12h2m2 0h2m2 0h2m2 0h2M8 15h8"/></svg></button>
+<button id="sound" title="Sound (M)" aria-label="Toggle sound"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9zM15 9q3 3 0 6m3-9q6 6 0 12"/></svg></button>
+<button id="settings" title="Options" aria-label="Options"><svg viewBox="0 0 24 24"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2.5"/><circle cx="15" cy="17" r="2.5"/></svg></button>
+<button id="pause" title="Pause (Esc)" aria-label="Pause" hidden><svg viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></svg></button>
+</nav>
+</header>
+<main id="home">
+<div id="cover">
+<div id="title"><h1>BREAK<span>WATER</span></h1></div>
+<div class="menu" inert>
+<button id="fight" class="selected"><svg viewBox="0 0 24 24"><path d="M4 3l4 1 13 14-3 3L4 7zM14 20l6-6M14 8l3-4 4-1-1 4-4 4M9 15l-6 6M4 14l6 6"/></svg>Fight now<kbd>Enter</kbd></button>
+<button id="practice"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4"/></svg>Free practice<kbd>F</kbd></button>
+<button id="learn"><svg viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8zM5 10v6l7 4 7-4v-6M22 8v8"/></svg>Tutorial<kbd>T</kbd></button>
+</div>
+<div id="loading" role="status">Loading arena…</div>
+</div>
+<footer><div><i></i> SPILLWAY <small> / &nbsp; ARENA 01</small></div><div id="device">KEYBOARD &nbsp; + &nbsp; GAMEPAD</div></footer>
+</main>
+<section id="hud" hidden>
+<div class="meter" id="left"></div><div id="center"><b id="timer"></b><small id="round"></small></div><div class="meter" id="right"></div>
+</section>
+<div id="announce"></div><div id="feedback"></div>
+<section id="lesson" hidden></section>
+<div id="quick" hidden></div>
+<div id="modal" hidden><article>
+<div class="eyebrow" id="subtitle"></div><h2 id="heading"></h2><div id="details"></div><div id="actions"></div>
+</article></div>
+<pre id="debug" hidden></pre>
+</body></html>
