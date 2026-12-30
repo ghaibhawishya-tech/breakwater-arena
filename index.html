@@ -4,8 +4,8 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#102733"><title>BREAKWATER — Mech Fighting</title>
 <link rel="icon" href="data:,">
-  <script type="module" crossorigin src="./assets/index-BRj9to-T.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BWIpEYYC.css">
+  <script type="module" crossorigin src="./assets/index-Cjch6a0B.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Cbqzoiyg.css">
 </head>
 <body class="loading">
 <canvas id="game" aria-label="Breakwater three-dimensional fighting arena"></canvas>
@@ -24,6 +24,7 @@
 <div id="title"><h1 aria-label="Breakwater"><svg viewBox="0 0 660 182" fill-rule="evenodd" aria-hidden="true"><path d="M20.0 0.0 L55.0 0.0 Q72.6 0.0 69.7 28.2 L67.0 53.7 Q65.5 68.4 56.6 75.0 Q65.8 79.0 63.4 101.7 L60.7 128.5 Q57.4 160.6 38.0 166.4 L0.0 179.0 ZM37.9 21.5 L32.9 67.2 L40.5 66.2 Q46.0 65.5 47.1 55.8 L49.9 29.3 Q50.8 20.9 46.0 21.1 ZM30.4 90.1 L24.2 147.4 L32.0 145.2 Q38.4 143.4 39.4 133.7 L43.3 97.5 Q44.3 87.7 38.1 88.8 Z"/><path d="M80.0 0.0 L115.0 0.0 Q133.2 0.0 131.1 24.1 L128.6 52.9 Q127.1 69.8 117.5 76.9 L124.1 143.6 L101.9 148.7 L97.5 84.5 L92.6 85.2 L86.1 152.7 L63.8 158.7 ZM98.9 20.4 L94.7 63.6 L102.3 62.8 Q107.2 62.3 107.9 54.8 L110.4 27.4 Q111.1 19.9 106.4 20.1 Z"/><path d="M142.7 0.0 L188.5 0.0 L187.3 17.7 L162.1 18.4 L159.4 52.8 L180.8 51.3 L179.5 70.2 L157.9 72.3 L154.4 117.1 L181.4 113.0 L180.1 133.0 L130.6 142.2 Z"/><path d="M186.5 132.0 L210.0 0.0 L239.0 0.0 L248.2 124.6 L225.3 126.8 L225.0 104.8 L210.8 106.2 L207.3 129.0 ZM213.2 87.8 L224.5 86.9 L222.3 22.4 Z"/><path d="M259.2 0.0 L279.5 0.0 L278.2 48.0 L293.6 0.0 L314.5 0.0 L296.0 54.7 L314.2 121.1 L291.3 121.8 L279.7 70.4 L277.4 77.6 L276.2 122.5 L254.7 124.0 Z"/><path d="M321.2 0.0 L341.5 0.0 L345.4 78.7 L352.2 0.0 L371.1 0.0 L380.6 79.6 L381.9 0.0 L402.1 0.0 L395.3 123.3 L370.9 121.9 L362.5 51.7 L356.5 121.4 L332.2 121.0 Z"/><path d="M413.2 124.7 L423.0 0.0 L452.0 0.0 L474.9 132.2 L452.0 128.9 L449.2 106.2 L435.0 104.8 L434.0 126.8 ZM435.5 86.9 L446.8 87.8 L437.7 22.4 Z"/><path d="M472.2 0.0 L524.8 0.0 L526.4 19.2 L510.1 18.7 L520.1 140.2 L498.6 136.1 L489.7 18.2 L473.4 17.8 Z"/><path d="M530.8 0.0 L576.7 0.0 L578.8 21.0 L553.6 20.1 L557.2 57.8 L578.6 60.0 L580.8 82.2 L559.2 79.1 L563.9 128.1 L590.9 134.2 L593.3 157.9 L543.8 145.3 Z"/><path d="M583.4 0.0 L618.4 0.0 Q636.6 0.0 639.9 29.6 L643.9 65.2 Q646.2 85.9 638.0 91.6 L660.0 179.0 L637.8 171.4 L619.0 93.8 L614.2 92.9 L622.0 166.4 L599.7 159.8 ZM606.6 22.2 L611.7 69.3 L619.3 70.4 Q624.1 71.0 623.2 62.5 L619.8 31.3 Q618.9 22.7 614.1 22.5 Z"/><path d="M215 143 Q296 127 391 129 L370 133 Z"/></svg></h1><div class="tagline">The Titans Rise</div></div>
 <div class="menu" inert>
 <button id="fight" class="selected"><svg viewBox="0 0 22 24"><path d="M2 1l19 11L2 23z"/></svg>Start Game</button>
+<button id="friends">Play with Friends</button>
 <button id="practice">Free Practice</button>
 <button id="learn">How to Play</button>
 </div>
@@ -33,6 +34,7 @@
 <section id="hud" hidden>
 <div class="meter" id="left"></div><div id="center"><b id="timer"></b><small id="round"></small></div><div class="meter" id="right"></div>
 </section>
+<div id="seat" hidden></div>
 <div id="announce"></div><div id="feedback"></div>
 <section id="lesson" hidden></section>
 <div id="quick" hidden></div>
